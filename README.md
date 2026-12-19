@@ -26,36 +26,50 @@ Passionné par le développement web, mobile, les réseaux, le machine learning 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 
-**Base de données & Réseaux**
+**Bases de données**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Réseaux](https://img.shields.io/badge/Réseaux-1BA0D7?logo=cisco&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
+**Réseaux**
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white)
+![VLAN](https://img.shields.io/badge/VLAN-555555)
+![RIP/RIPng](https://img.shields.io/badge/RIP%2FRIPng-555555)
+![GNS3](https://img.shields.io/badge/GNS3-0A7F3F)
 
 **IA & Data**
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?logo=scikitlearn&logoColor=white)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?logo=opencv&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 
 ## 📂 Projets
 
 ### 🚗 Suivi de véhicules sur autoroute par flot optique
-Projet de vision par ordinateur (Sujet 2) : estimation du mouvement de plusieurs objets et suivi de véhicules sur autoroute par **flot optique**. Étude et entraînement des algorithmes sur un dataset.
+Projet de vision par ordinateur : estimation du mouvement de plusieurs objets et suivi de véhicules sur autoroute par **flot optique**.
 `Python` `OpenCV` `Computer Vision`
+
+### 🤖 Entraînement et évaluation d'algorithmes de Machine Learning
+Prétraitement d'un dataset, entraînement et comparaison de plusieurs algorithmes de ML vus en cours, évaluation par métriques et validation.
+`Python` `Machine Learning`
 
 ### 🩸 Don Connect : gestion des dons de sang (PFA)
 Application web de gestion des dons de sang, réalisée en équipe.
-- **Frontend** : React + TypeScript
-- **Backend** : Java + Spring Boot
+
+* **Frontend** : React + TypeScript
+* **Backend** : Java + Spring Boot
+
 `React` `TypeScript` `Java` `Spring Boot`
 
 ### 💊 AI Assisted Prescription Generation
 Projet d'équipe de génération d'ordonnances assistée par IA.
-`IA`
+`Python` `IA`
 
 ### 📱 Application de gestion des absences
 Application mobile de gestion des absences.
 `Flutter`
 
-### 🚘 Projet_Loc_Voit
-Gestion de location de voitures.
-`Laravel` `Blade`
+### 🚘 Location de voitures
+Application web de gestion de parc et de réservations automobiles.
+`Laravel` `Blade` `MySQL`
+
 ## 📫 Contact
 [LinkedIn](https://linkedin.com/in/amine-aaouad) · amineaaouad17@email.com
